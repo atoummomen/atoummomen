@@ -1,0 +1,48 @@
+name: Refresh profile dashboard
+
+on:
+  schedule:
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-dashboard.yml'
+      - 'scripts/render_dashboard.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Render GitHub contribution data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render_dashboard.py --output "$RUNNER_TEMP/dashboard.svg"
+      - name: Update dashboard data branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          blob=$(git hash-object -w "$RUNNER_TEMP/dashboard.svg")
+          tree=$(printf '100644 blob %s\tdashboard.svg\n' "$blob" | git mktree)
+          if git ls-remote --exit-code origin refs/heads/dashboard-data >/dev/null; then
+            git fetch origin refs/heads/dashboard-data
+            parent=$(git rev-parse FETCH_HEAD)
+            if [ "$(git rev-parse "$parent^{tree}")" = "$tree" ]; then
+              echo "Dashboard unchanged"
+              exit 0
+            fi
+            commit=$(printf 'Refresh contribution dashboard\n' | git commit-tree "$tree" -p "$parent")
+          else
+            commit=$(printf 'Initialize contribution dashboard\n' | git commit-tree "$tree")
+          fi
+          git push origin "$commit:refs/heads/dashboard-data"
