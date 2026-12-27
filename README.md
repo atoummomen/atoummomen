@@ -11,26 +11,6 @@ My current research looks at the safety of agentic AI in network management, spe
   <img src="assets/agentic-datacenter.svg" alt="Concept architecture of telemetry and reasoning agents and a policy gate connected to a leaf-spine data center" width="100%">
 </p>
 
-## Socials
-
-[LinkedIn](https://www.linkedin.com/in/momen-atoum/) · [Email](mailto:atoummomen@gmail.com)
-
-## Tech Stack
-
-<p>
-  <img src="assets/skills/python.svg" alt="Python" title="Python" width="44" height="44">
-  <img src="assets/skills/c.svg" alt="C" title="C" width="44" height="44">
-  <img src="assets/skills/bash.svg" alt="Bash" title="Bash" width="44" height="44">
-  <img src="assets/skills/linux.svg" alt="Linux" title="Linux" width="44" height="44">
-  <img src="assets/skills/docker.svg" alt="Docker" title="Docker" width="44" height="44">
-  <img src="assets/skills/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="44" height="44">
-  <img src="assets/skills/openstack.svg" alt="OpenStack" title="OpenStack" width="44" height="44">
-  <img src="assets/skills/qemu.svg" alt="QEMU" title="QEMU" width="44" height="44">
-  <img src="assets/skills/modelcontextprotocol.svg" alt="Model Context Protocol" title="Model Context Protocol" width="44" height="44">
-</p>
-
-<sub>Logos from [Devicon](https://github.com/devicons/devicon) and [Simple Icons](https://github.com/simple-icons/simple-icons).</sub>
-
 ## Selected projects
 
 - **[DC Network RAG](https://github.com/atoummomen/dc-network-rag)** — Evidence-grounded fault diagnosis in a simulated leaf-spine data center.
