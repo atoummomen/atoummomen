@@ -11,14 +11,25 @@ My current research looks at the safety of agentic AI in network management, spe
   <img src="assets/agentic-datacenter.svg" alt="Concept architecture of telemetry and reasoning agents and a policy gate connected to a leaf-spine data center" width="100%">
 </p>
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/technology-stack.svg" alt="Languages and infrastructure tools" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/atoummomen/atoummomen/dashboard-data/dashboard.svg" alt="GitHub contribution activity and weekly trend" width="100%"></td>
-  </tr>
-</table>
+## Socials
 
-<sub>Technology logos from [Devicon](https://github.com/devicons/devicon). The dashboard is generated from GitHub contribution data and refreshed daily.</sub>
+[LinkedIn](https://www.linkedin.com/in/momen-atoum/) · [Email](mailto:atoummomen@gmail.com)
+
+## Tech Stack
+
+<p>
+  <img src="assets/skills/python.svg" alt="Python" title="Python" width="44" height="44">
+  <img src="assets/skills/c.svg" alt="C" title="C" width="44" height="44">
+  <img src="assets/skills/bash.svg" alt="Bash" title="Bash" width="44" height="44">
+  <img src="assets/skills/linux.svg" alt="Linux" title="Linux" width="44" height="44">
+  <img src="assets/skills/docker.svg" alt="Docker" title="Docker" width="44" height="44">
+  <img src="assets/skills/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="44" height="44">
+  <img src="assets/skills/openstack.svg" alt="OpenStack" title="OpenStack" width="44" height="44">
+  <img src="assets/skills/qemu.svg" alt="QEMU" title="QEMU" width="44" height="44">
+  <img src="assets/skills/modelcontextprotocol.svg" alt="Model Context Protocol" title="Model Context Protocol" width="44" height="44">
+</p>
+
+<sub>Logos from [Devicon](https://github.com/devicons/devicon) and [Simple Icons](https://github.com/simple-icons/simple-icons).</sub>
 
 ## Selected projects
 
